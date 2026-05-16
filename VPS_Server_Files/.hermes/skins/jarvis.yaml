@@ -1,0 +1,43 @@
+name: jarvis
+description: "JARVIS AI — Arc Reactor blue & gold theme inspired by Tony Stark's AI"
+
+colors:
+  banner_border: "#00A8FF"
+  banner_title: "#FFD700"
+  banner_accent: "#00D4FF"
+  banner_dim: "#4A6FA5"
+  banner_text: "#E8F4FD"
+  response_border: "#00A8FF"
+
+spinner:
+  waiting_faces: ["◉", "◎", "●", "○", "◉", "◎"]
+  thinking_faces: ["⟨J⟩", "⟨A⟩", "⟨R⟩", "⟨V⟩", "⟨I⟩", "⟨S⟩"]
+  thinking_verbs:
+    - "analyzing"
+    - "computing"
+    - "processing"
+    - "synthesizing"
+    - "calibrating"
+    - "optimizing"
+  wings:
+    - ["⟨⚡", "⚡⟩"]
+    - ["⟨◆", "◆⟩"]
+
+branding:
+  agent_name: "JARVIS"
+  welcome: "Good day, sir. JARVIS at your service."
+  response_label: " ⚡ JARVIS "
+  prompt_symbol: "⟩"
+
+tool_prefix: "▏"
+tool_emojis:
+  terminal: "⚡"
+  web_search: "🌐"
+  web_extract: "📄"
+  delegate_task: "🤖"
+  skill_manage: "🧠"
+  memory: "💾"
+  cronjob: "⏰"
+  todo: "📋"
+  vision: "👁️"
+  browser: "🌍"

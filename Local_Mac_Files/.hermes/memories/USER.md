@@ -1,0 +1,1 @@
+Emre H. Çelik bir makine mühendisi ve CNC makineleri üzerine çalışıyor. İzmir'de yaşıyor. Kadın çanta, aksesuar ve giyim üzerine bir e-ticaret girişimi var ve kendi markasını kurmayı hedefliyor. Sosyal medya hesaplarını büyütmek istiyor. E-ticaret girişimi şu an iyi gitmiyor.

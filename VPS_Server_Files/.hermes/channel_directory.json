@@ -1,0 +1,45 @@
+{
+  "updated_at": "2026-05-16T19:24:43.295191",
+  "platforms": {
+    "telegram": [
+      {
+        "id": "1118121663",
+        "name": "Emre H. Çelik",
+        "type": "dm",
+        "thread_id": null
+      },
+      {
+        "id": "-1003934468224:1",
+        "name": "aneve / topic 1",
+        "type": "group",
+        "thread_id": "1"
+      },
+      {
+        "id": "-1003934468224:14",
+        "name": "aneve / topic 14",
+        "type": "group",
+        "thread_id": "14"
+      }
+    ],
+    "discord": [],
+    "whatsapp": [],
+    "slack": [],
+    "signal": [],
+    "mattermost": [],
+    "matrix": [],
+    "homeassistant": [],
+    "email": [],
+    "sms": [],
+    "dingtalk": [],
+    "feishu": [],
+    "wecom": [],
+    "wecom_callback": [],
+    "weixin": [],
+    "bluebubbles": [],
+    "qqbot": [],
+    "yuanbao": [],
+    "google_chat": [],
+    "irc": [],
+    "teams": []
+  }
+}

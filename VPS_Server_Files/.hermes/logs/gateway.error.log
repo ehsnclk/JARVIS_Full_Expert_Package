@@ -1,0 +1,80 @@
+WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+ERROR gateway.run: kanban dispatcher: tick failed on board default
+Traceback (most recent call last):
+  File "/Users/emre/Documents/antigravity/hermes-agent/gateway/run.py", line 3931, in _tick_once_for_board
+    conn = _kb.connect(board=slug)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/emre/Documents/antigravity/hermes-agent/hermes_cli/kanban_db.py", line 920, in connect
+    conn.execute("PRAGMA journal_mode=WAL")
+sqlite3.OperationalError: database is locked
+WARNING gateway.run: Unauthorized user: 1118121663 (Emre H. Çelik) on telegram
+WARNING gateway.run: Unauthorized user: 1118121663 (Emre H. Çelik) on telegram
+ERROR root: API call failed after 3 retries. HTTP 404: No endpoints found for google/gemini-2.5-flash:free. | provider=openrouter model=google/gemini-2.5-flash:free msgs=2 tokens=~4,313
+WARNING agent.title_generator: Title generation failed: Error code: 404 - {'error': {'message': 'No endpoints found for google/gemini-2.5-flash:free.', 'code': 404}, 'user_id': 'user_3DS9eALsTDUUVVfF5wQW63PDu4Y'}
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre             13665  47.4  0.3 442273120  55152   ??  S    10:10PM   0:00.22 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 ./hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+ERROR root: API call failed after 3 retries. HTTP 429: Provider returned error | provider=openrouter model=meta-llama/llama-3.3-70b-instruct:free msgs=2 tokens=~4,316
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+WARNING agent.auxiliary_client: Auxiliary auto-detect: no provider available (tried: openrouter, nous, local/custom, api-key). Compression, summarization, and memory flush will not work. Set OPENROUTER_API_KEY or configure a local model in config.yaml.
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+WARNING agent.auxiliary_client: Auxiliary auto-detect: no provider available (tried: openrouter, nous, local/custom, api-key). Compression, summarization, and memory flush will not work. Set OPENROUTER_API_KEY or configure a local model in config.yaml.
+WARNING agent.title_generator: Title generation failed: No LLM provider configured for task=title_generation provider=auto. Run: hermes setup
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre             13708  39.4  0.3 442268880  55120   ??  S    10:12PM   0:00.19 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 ./hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre             13733  49.0  0.3 442277104  55072   ??  S    10:13PM   0:00.20 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 ./hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+WARNING agent.auxiliary_client: Auxiliary auto-detect: no provider available (tried: openrouter, nous, local/custom, api-key). Compression, summarization, and memory flush will not work. Set OPENROUTER_API_KEY or configure a local model in config.yaml.
+ERROR root: API call failed after 3 retries. HTTP 404: No endpoints found that support tool use. Try disabling "clarify". To learn more about provider routing, visit: https://openrouter.ai/docs/guides/routing/provider-selection | provider=openrouter model=nousresearch/hermes-3-llama-3.1-405b:free msgs=4 tokens=~4,351
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+WARNING agent.auxiliary_client: Auxiliary auto-detect: no provider available (tried: openrouter, nous, local/custom, api-key). Compression, summarization, and memory flush will not work. Set OPENROUTER_API_KEY or configure a local model in config.yaml.
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+WARNING agent.auxiliary_client: Auxiliary auto-detect: no provider available (tried: openrouter, nous, local/custom, api-key). Compression, summarization, and memory flush will not work. Set OPENROUTER_API_KEY or configure a local model in config.yaml.
+WARNING agent.title_generator: Title generation failed: No LLM provider configured for task=title_generation provider=auto. Run: hermes setup
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno 8] nodename nor servname provided, or not known); trying fallback IPs 149.154.166.110
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org path unreachable; using sticky fallback IP 149.154.166.110
+WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno 8] nodename nor servname provided, or not known); trying fallback IPs 149.154.167.220
+WARNING gateway.platforms.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+WARNING gateway.platforms.telegram: [Telegram] Connect attempt 1/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 1s
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno 8] nodename nor servname provided, or not known); trying fallback IPs 149.154.167.220
+WARNING gateway.platforms.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+WARNING gateway.platforms.telegram: [Telegram] Connect attempt 2/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 2s
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org connection failed ([Errno 8] nodename nor servname provided, or not known); trying fallback IPs 149.154.167.220
+WARNING gateway.platforms.telegram_network: [Telegram] Fallback IP 149.154.167.220 failed: All connection attempts failed
+WARNING gateway.platforms.telegram: [Telegram] Connect attempt 3/8 failed: httpx.ConnectError: All connection attempts failed — retrying in 4s
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3290  42.1  0.3 442273056  55296   ??  S     3:54PM   0:00.18 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: No user allowlists configured. All unauthorized users will be denied. Set GATEWAY_ALLOW_ALL_USERS=true in ~/.hermes/.env to allow open access, or configure platform allowlists (e.g., TELEGRAM_ALLOWED_USERS=your_id).
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3315  41.6  0.3 442268512  55184   ??  S     3:55PM   0:00.16 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3345  19.3  0.3 442264624  55120   ??  S     3:56PM   0:00.17 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: Unrecognized slash command /start from telegram — replying with unknown-command notice
+ERROR root: Non-retryable client error: Error code: 400 - {'error': {'message': 'openrouter/qwen/qwen3-coder-plus:free is not a valid model ID', 'code': 400}, 'user_id': 'user_3DS9eALsTDUUVVfF5wQW63PDu4Y'}
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3368  39.8  0.3 442261152  55136   ??  S     3:58PM   0:00.17 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3384  34.5  0.3 442264576  55120   ??  S     4:00PM   0:00.17 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+ERROR root: API call failed after 3 retries. HTTP 429: Provider returned error | provider=openrouter model=qwen/qwen3-coder:free msgs=2 tokens=~4,350
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+WARNING agent.auxiliary_client: resolve_provider_client: openrouter requested but OpenRouter credential pool has no usable entries (credentials may be exhausted)
+ERROR root: Non-retryable client error: Error code: 400 - {'error': {'message': 'gemini/gemini-2.5-flash-preview is not a valid model ID', 'code': 400}, 'user_id': 'user_3DS9eALsTDUUVVfF5wQW63PDu4Y'}
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3420  28.6  0.3 442264464  55088   ??  S     4:02PM   0:00.16 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3449  45.6  0.3 442268928  55840   ??  S     4:03PM   0:00.18 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+ERROR root: Non-retryable client error: Error code: 400 - {'error': {'message': 'gemini-2.5-flash-preview is not a valid model ID', 'code': 400}, 'user_id': 'user_3DS9eALsTDUUVVfF5wQW63PDu4Y'}
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              3526  40.2  0.3 442277024  55520   ??  S     4:06PM   0:00.19 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+ERROR root: API call failed after 3 retries. HTTP 404: Gemini HTTP 404 (NOT_FOUND): models/gemini-2.5-flash-preview is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods. | provider=gemini model=gemini-2.5-flash-preview msgs=4 tokens=~4,396
+WARNING agent.title_generator: Title generation failed: Gemini HTTP 404 (NOT_FOUND): models/gemini-2.5-flash-preview is not found for API version v1beta, or is not supported for generateContent. Call ListModels to see the list of available models and their supported methods.
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              4683  41.9  0.3 442273072  55440   ??  S     4:11PM   0:00.17 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.run: Shutdown diagnostic — other hermes processes running:
+  emre              4708  35.2  0.3 442265232  54976   ??  S     4:12PM   0:00.17 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/python3 /Users/emre/Documents/antigravity/hermes-agent/venv/bin/hermes gateway restart
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org connection failed (); trying fallback IPs 149.154.166.110
+WARNING gateway.platforms.telegram_network: [Telegram] Primary api.telegram.org path unreachable; using sticky fallback IP 149.154.166.110

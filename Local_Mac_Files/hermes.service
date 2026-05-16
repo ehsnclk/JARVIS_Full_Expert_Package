@@ -1,0 +1,15 @@
+[Unit]
+Description=Hermes Multi-Agent Gateway
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/home/ubuntu/hermes-agent
+Environment=PATH=/home/ubuntu/hermes-agent/venv/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin
+ExecStart=/home/ubuntu/hermes-agent/venv/bin/python3 cli.py --gateway
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUNA - Yeni Nesil Kadın Çantaları</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            -webkit-font-smoothing: antialiased;
+            color: #111;
+            background: #fff;
+            line-height: 1.5;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 14px 28px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            border: none;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+        }
+        .btn-outline {
+            border: 2px solid #667eea;
+            background: transparent;
+            color: #667eea;
+            padding: 12px 26px;
+            border-radius: 25px;
+            font-weight: 600;
+            text-transform: uppercase;
+            font-size: 12px;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .btn-outline:hover {
+            background: #667eea;
+            color: white;
+        }
+        .product-hover {
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+        .product-hover:hover {
+            transform: scale(1.05);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .social-proof {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .hero-video {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 70vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+        .floating-elements {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+        .float-item {
+            position: absolute;
+            animation: float 6s ease-in-out infinite;
+            opacity: 0.1;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.9);
+            z-index: 1000;
+        }
+        .modal.active {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .insta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 4px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex items-center justify-between h-16">
+                <div class="text-2xl font-bold bg-gradient-to-r from-purple-600 to-blue-600 bg-clip-text text-transparent">LUNA</div>
+                <nav class="hidden md:flex space-x-6">
+                    <a href="#" class="font-medium hover:text-purple-600 transition-colors">Çantalar</a>
+                    <a href="#" class="font-medium hover:text-purple-600 transition-colors">Trend</a>
+                    <a href="#" class="font-medium hover:text-purple-600 transition-colors">Koleksiyon</a>
+                    <a href="#" class="font-medium hover:text-purple-600 transition-colors">İndirim</a>
+                </nav>
+                <div class="flex items-center space-x-4">
+                    <div class="social-proof text-sm text-gray-600">
+                        <span>💜</span>
+                        <span>25K takipçi</span>
+                    </div>
+                    <button class="relative">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+                        </svg>
+                        <span class="absolute -top-2 -right-2 bg-red-500 text-white text-xs rounded-full w-5 h-5 flex items-center justify-center">3</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-video text-white relative overflow-hidden">
+        <div class="floating-elements">
+            <div class="float-item top-10 left-10 text-4xl">✨</div>
+            <div class="float-item top-20 right-20 text-3xl">👜</div>
+            <div class="float-item bottom-20 left-20 text-2xl">💎</div>
+            <div class="float-item bottom-10 right-10 text-4xl">🌟</div>
+        </div>
+        
+        <div class="text-center z-10 relative px-6">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">
+                SEN <br><span class="text-yellow-300">ÖZEL</span>SİN
+            </h1>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                Genç, dinamik ve özgüvenli kadınların tercih ettiği çantalar. İzmir'den tüm Türkiye'ye! 🇹🇷
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="btn-primary">ŞİMDİ SATIN AL</button>
+                <button class="btn-outline">INSTAGRAM'DA GÖZAT</button>
+            </div>
+            
+            <div class="mt-12 flex justify-center items-center gap-8 text-sm opacity-80">
+                <div class="text-center">
+                    <div class="font-bold text-2xl">500+</div>
+                    <div>Mutlu Müşteri</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-bold text-2xl">4.9⭐</div>
+                    <div>Değerlendirme</div>
+                </div>
+                <div class="text-center">
+                    <div class="font-bold text-2xl">24h</div>
+                    <div>Hızlı Kargo</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trending Products -->
+    <section class="py-16 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">🔥 Şu An Trend</h2>
+                <p class="text-lg text-gray-600">Instagram'da en çok beğeni alan parçalarımız</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="product-hover bg-white rounded-2xl p-6 shadow-lg" onclick="showProduct('Luna Power', '₺1.999', 'Genç profesyonellerin favorisi')">
+                    <div class="bg-gradient-to-br from-pink-100 to-purple-100 aspect-square rounded-xl mb-6 flex items-center justify-center">
+                        <div class="text-6xl">👜</div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-xl font-bold">Luna Power</h3>
+                        <span class="bg-red-100 text-red-600 text-xs px-2 py-1 rounded-full font-semibold">YENİ</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Günlük kullanım için ideal</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-purple-600">₺1.999</span>
+                        <span class="text-sm text-gray-500">❤️ 234 beğeni</span>
+                    </div>
+                </div>
+
+                <div class="product-hover bg-white rounded-2xl p-6 shadow-lg" onclick="showProduct('Luna Night', '₺2.499', 'Gece çıkışları için şık tasarım')">
+                    <div class="bg-gradient-to-br from-blue-100 to-indigo-100 aspect-square rounded-xl mb-6 flex items-center justify-center">
+                        <div class="text-6xl">👛</div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-xl font-bold">Luna Night</h3>
+                        <span class="bg-yellow-100 text-yellow-600 text-xs px-2 py-1 rounded-full font-semibold">🔥 HIT</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Gece için zarif tasarım</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-purple-600">₺2.499</span>
+                        <span class="text-sm text-gray-500">❤️ 567 beğeni</span>
+                    </div>
+                </div>
+
+                <div class="product-hover bg-white rounded-2xl p-6 shadow-lg" onclick="showProduct('Luna Sport', '₺1.599', 'Aktif yaşam tarzı için sporty çanta')">
+                    <div class="bg-gradient-to-br from-green-100 to-teal-100 aspect-square rounded-xl mb-6 flex items-center justify-center">
+                        <div class="text-6xl">🎒</div>
+                    </div>
+                    <div class="flex justify-between items-start mb-3">
+                        <h3 class="text-xl font-bold">Luna Sport</h3>
+                        <span class="bg-green-100 text-green-600 text-xs px-2 py-1 rounded-full font-semibold">EKO</span>
+                    </div>
+                    <p class="text-gray-600 mb-3">Sporty ve fonksiyonel</p>
+                    <div class="flex justify-between items-center">
+                        <span class="text-xl font-bold text-purple-600">₺1.599</span>
+                        <span class="text-sm text-gray-500">❤️ 189 beğeni</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Feed -->
+    <section class="py-16 bg-black text-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-bold mb-4">📸 #LunaStyle</h2>
+                <p class="text-lg opacity-80">Müşterilerimizin paylaşımları</p>
+            </div>
+            
+            <div class="insta-grid mb-8">
+                <div class="aspect-square bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center">
+                    <span class="text-4xl">📸</span>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-blue-500 to-purple-500 rounded-lg flex items-center justify-center">
+                    <span class="text-4xl">💕</span>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-pink-500 to-red-500 rounded-lg flex items-center justify-center">
+                    <span class="text-4xl">✨</span>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-green-500 to-blue-500 rounded-lg flex items-center justify-center">
+                    <span class="text-4xl">🌟</span>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-yellow-500 to-orange-500 rounded-lg flex items-center justify-center">
+                    <span class="text-4xl">👑</span>
+                </div>
+                <div class="aspect-square bg-gradient-to-br from-indigo-500 to-purple-500 rounded-lg flex items-center justify-center">
+                    <span class="text-4xl">💎</span>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <button class="btn-primary">TAKİP ET @LUNABAGS</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 gradient-bg text-white text-center">
+        <div class="max-w-4xl mx-auto px-6">
+            <h2 class="text-5xl font-bold mb-6">Senin Tarzın Nerede?</h2>
+            <p class="text-xl mb-8">Kendi tarzını oluştur, farkını ortaya koy! İlk alışverişinde %20 indirim!</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <input type="email" placeholder="E-posta adresin" class="px-6 py-4 rounded-full text-black font-medium w-full sm:w-80">
+                <button class="btn-primary">%20 İNDİRİM AL</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="text-2xl font-bold bg-gradient-to-r from-purple-400 to-blue-400 bg-clip-text text-transparent mb-4">LUNA</div>
+                    <p class="text-gray-400 mb-4">Genç, dinamik, özgüvenli</p>
+                    <div class="flex space-x-4">
+                        <span class="cursor-pointer hover:text-purple-400">📱</span>
+                        <span class="cursor-pointer hover:text-purple-400">📸</span>
+                        <span class="cursor-pointer hover:text-purple-400">🐦</span>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Kategoriler</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Günlük Çantalar</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Gece Çantaları</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Sporty Çantalar</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Müşteri</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">Size Rehberi</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">İade & Değişim</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Kargo Bilgisi</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">İletişim</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>📍 Alsancak, İzmir</li>
+                        <li>📞 +90 555 XXX XX XX</li>
+                        <li>📧 hello@lunabags.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 LUNA. Genç ruhlara özel tasarımlar ✨</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Product Modal -->
+    <div id="productModal" class="modal">
+        <div class="bg-white p-8 max-w-md mx-4 text-center rounded-2xl">
+            <h3 id="modalTitle" class="text-2xl font-bold mb-4 text-black"></h3>
+            <p id="modalPrice" class="text-xl mb-4 text-purple-600"></p>
+            <p id="modalDesc" class="text-gray-600 mb-6"></p>
+            <div class="flex space-x-4 justify-center">
+                <button class="btn-primary">SATIN AL</button>
+                <button onclick="closeModal()" class="btn-outline">KAPAT</button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        function showProduct(title, price, desc) {
+            document.getElementById('modalTitle').textContent = title;
+            document.getElementById('modalPrice').textContent = price;
+            document.getElementById('modalDesc').textContent = desc;
+            document.getElementById('productModal').classList.add('active');
+        }
+
+        function closeModal() {
+            document.getElementById('productModal').classList.remove('active');
+        }
+
+        document.getElementById('productModal').addEventListener('click', function(e) {
+            if (e.target === this) {
+                closeModal();
+            }
+        });
+    </script>
+</body>
+</html>

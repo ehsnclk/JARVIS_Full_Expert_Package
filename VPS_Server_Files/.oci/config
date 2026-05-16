@@ -1,0 +1,6 @@
+[DEFAULT]
+user=ocid1.user.oc1..aaaaaaaa2dw4xwil3uppcq46iup5qogalk4kils354fylmympzk2uc3qvtsq
+fingerprint=c5:0c:27:24:9a:d4:49:74:28:e7:42:f3:4e:be:b6:bf
+tenancy=ocid1.tenancy.oc1..aaaaaaaae5kek2llp3howiflyx4nnsh4xnpzhnboynrb7qfnreswaypatnxq
+region=eu-frankfurt-1
+key_file=/home/ubuntu/.oci/oci_api_key.pem
